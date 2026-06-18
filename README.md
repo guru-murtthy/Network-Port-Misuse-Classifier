@@ -1,5 +1,10 @@
 # 🛡️ SSH Guardian India - Network Port Security & Intrusion Classifier
 
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-green?style=flat&logo=vercel)](https://public-beta-green.vercel.app)
+
+> [!TIP]
+> **Live Web Demo**: Interact with the live dashboard simulation directly in your browser at **[https://public-beta-green.vercel.app](https://public-beta-green.vercel.app)** (production mirror: [https://public-qk5ea8prn-gururaj-hs-projects.vercel.app](https://public-qk5ea8prn-gururaj-hs-projects.vercel.app)).
+
 ```text
   ██████╗███████╗██╗  ██╗     ██████╗ ██╗   ██╗ █████╗ ██████╗ ██████╗ ██╗ █████╗ 
  ██╔════╝██╔════╝██║  ██║    ██╔════╝ ██║   ██║██╔══██╗██╔══██╗██╔══██╗██║██╔══██╗
