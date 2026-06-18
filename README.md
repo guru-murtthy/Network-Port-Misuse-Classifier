@@ -1,13 +1,10 @@
 # 🛡️ SSH Guardian India - Network Port Security & Intrusion Classifier
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://network-port-misuse-classifier-kmtfj7p8qnfnjywvgzsfyu.streamlit.app/)
-[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-green?style=flat&logo=vercel)](https://public-beta-green.vercel.app)
 [![Deploy to Render](https://render.com/images/deploy-to-render.svg)](https://render.com/deploy?repo=https://github.com/guru-murtthy/Network-Port-Misuse-Classifier)
 
 > [!TIP]
 > **Live Web Application (Full Features)**: Interact with the real stateful Python Streamlit dashboard directly at **[Streamlit Community Cloud](https://network-port-misuse-classifier-kmtfj7p8qnfnjywvgzsfyu.streamlit.app/)**.
->
-> **Live Web Demo (Static Simulation)**: Interact with the client-side simulation directly in your browser at **[Vercel Demo Link](https://public-beta-green.vercel.app)**.
 
 ```text
   ██████╗███████╗██╗  ██╗     ██████╗ ██╗   ██╗ █████╗ ██████╗ ██████╗ ██╗ █████╗ 
