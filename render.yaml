@@ -1,0 +1,14 @@
+# Render Blueprint Specification for SSH Guardian India
+# https://render.com/docs/blueprints
+
+services:
+  - type: web
+    name: ssh-guardian-india
+    runtime: python
+    buildCommand: pip install -r requirements.txt && PYTHONPATH=src/classifier python src/classifier/model_training.py
+    startCommand: streamlit run src/dashboard/app.py --server.port $PORT --server.address 0.0.0.0
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.12
+      - key: PYTHONPATH
+        value: src/classifier:src/collector:src/detector:src/responder

@@ -1,9 +1,10 @@
 # 🛡️ SSH Guardian India - Network Port Security & Intrusion Classifier
 
 [![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-green?style=flat&logo=vercel)](https://public-beta-green.vercel.app)
+[![Deploy to Render](https://render.com/images/deploy-to-render.svg)](https://render.com/deploy?repo=https://github.com/guru-murtthy/Network-Port-Misuse-Classifier)
 
 > [!TIP]
-> **Live Web Demo**: Interact with the live dashboard simulation directly in your browser at **[https://public-beta-green.vercel.app](https://public-beta-green.vercel.app)** (production mirror: [https://public-qk5ea8prn-gururaj-hs-projects.vercel.app](https://public-qk5ea8prn-gururaj-hs-projects.vercel.app)).
+> **Live Web Demo (Static)**: Interact with the live dashboard simulation directly in your browser at **[https://public-beta-green.vercel.app](https://public-beta-green.vercel.app)** (production mirror: [https://public-qk5ea8prn-gururaj-hs-projects.vercel.app](https://public-qk5ea8prn-gururaj-hs-projects.vercel.app)).
 
 ```text
   ██████╗███████╗██╗  ██╗     ██████╗ ██╗   ██╗ █████╗ ██████╗ ██████╗ ██╗ █████╗ 
@@ -116,6 +117,13 @@ Verify code features and inference accuracy before launching:
 .venv/bin/streamlit run src/dashboard/app.py
 ```
 Open your browser to the URL output by Streamlit (usually **[http://localhost:8501](http://localhost:8501)**).
+
+### 7. Deployment on Render (Backend Python Server)
+Deploy the full stateful Python Streamlit dashboard as a live web server using Render:
+1. Click the **Deploy to Render** button at the top of the README or go to [https://dashboard.render.com](https://dashboard.render.com).
+2. Connect your cloned GitHub repository.
+3. Render will automatically read the [render.yaml](file:///home/gururaj/Videos/ml-port/render.yaml) file, configuring dependencies, training features, and launching the server on a dynamic port.
+4. Click **Create Web Service** to launch the deployment.
 
 ---
 
