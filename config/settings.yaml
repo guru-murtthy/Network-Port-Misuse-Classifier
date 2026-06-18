@@ -1,0 +1,44 @@
+# SSH Guardian India - Settings Configuration
+
+system:
+  timezone: "Asia/Kolkata"  # IST Timezone (UTC +5:30)
+  working_hours:
+    start: 9   # 9 AM IST
+    end: 18    # 6 PM IST
+  language: "en"  # "en" for English, "hi" for Hindi alerts
+
+paths:
+  sample_dataset: "data/sample_dataset.csv"
+  threat_intel: "data/threat_intelligence.csv"
+  mock_auth_log: "data/mock_auth.log"
+  real_auth_log: "/var/log/auth.log"
+  blocked_ips: "data/blocked_ips.json"
+  incidents: "data/incidents.json"
+  model_path: "models/trained_model.pkl"
+
+monitoring:
+  packet_capture:
+    enabled: true
+    interface: "any"
+    port: 22
+  log_tail:
+    enabled: true
+    check_interval_sec: 1.0
+
+detection:
+  window_seconds: 60
+  min_confidence_to_block: 80.0
+
+response:
+  auto_block: true
+  block_duration_hours: 24
+  simulation_mode: true  # If true, won't execute raw sudo iptables, instead logs to blocked_ips.json
+
+alerts:
+  telegram:
+    enabled: false
+    token: "PLACEHOLDER_BOT_TOKEN"
+    chat_id: "PLACEHOLDER_CHAT_ID"
+  slack:
+    enabled: false
+    webhook_url: "PLACEHOLDER_WEBHOOK_URL"

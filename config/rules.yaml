@@ -1,0 +1,34 @@
+# SSH Guardian India - Static Threshold Rules (Fallback heuristics)
+
+brute_force:
+  max_attempts: 5
+  time_window_seconds: 60
+  action: "BLOCK_IP"
+  block_duration_hours: 24
+  confidence: 95.0
+
+credential_stuffing:
+  max_attempts: 20
+  min_unique_usernames: 10
+  time_window_seconds: 120
+  action: "PERMANENT_BLOCK"
+  confidence: 92.0
+
+data_exfiltration:
+  bytes_sent_mb_threshold: 100.0
+  max_session_duration_seconds: 3600
+  action: "TERMINATE_SESSION"
+  confidence: 87.0
+
+geographic_anomaly:
+  trusted_countries:
+    - "IN"
+    - "US"
+    - "GB"
+  action: "MFA_REQUIRED"
+  confidence: 78.0
+
+ssh_tunnel_abuse:
+  tunnel_detected: true
+  action: "TERMINATE_SESSION"
+  confidence: 91.0
